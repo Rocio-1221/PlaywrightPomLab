@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"../features/blaze/agregar_carrito.feature: Verificar título y precio del producto","4173","test_verificar_titulo_y_precio","steps.blaze","2026-06-07","passed","2026-06-07","","test_agregar_blaze","",""
+"../features/blaze/agregar_carrito.feature: Agregar un artículo al carrito y verificarlo","9362","test_agregar_articulo_y_verificar","steps.blaze","2026-06-07","passed","2026-06-07","","test_agregar_blaze","",""
+"../features/blaze/agregar_carrito.feature: Finalizar la compra de un producto con éxito","13103","test_finalizar_compra_checkout","steps.blaze","2026-06-07","passed","2026-06-07","","test_agregar_blaze","",""

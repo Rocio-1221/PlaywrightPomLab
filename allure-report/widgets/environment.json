@@ -1,0 +1,1 @@
+[{"values":["Chromium"],"name":"Browser"},{"values":["125"],"name":"Browser.Version"},{"values":["https://sauce-demo.myshopify.com"],"name":"Base.URL"},{"values":["3.14.4"],"name":"Python.Version"},{"values":["Windows 11"],"name":"OS"},{"values":["pytest-bdd + Playwright"],"name":"Framework"},{"values":["2.13.5"],"name":"Allure.Version"}]

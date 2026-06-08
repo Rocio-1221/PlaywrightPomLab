@@ -1,0 +1,2 @@
+Esperado : 'Dell i7 8gb'
+Obtenido : 'Dell i7 8gb'
